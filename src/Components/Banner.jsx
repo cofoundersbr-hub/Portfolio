@@ -1,9 +1,10 @@
 import React from 'react'
+import BannerImg from '../assets/Banner_img.jpeg'
 
 const Banner = () => {
   return (
     <div className='Banner'>
-      <img src="./src/assets/Banner_img.jpeg" alt="" />
+      <img src={BannerImg} alt="" />
       <div className="BannerText">
         <h1>Choose Your Stream With Confidence</h1>
         <p>
